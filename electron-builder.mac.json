@@ -1,0 +1,47 @@
+{
+  "appId": "com.local.apkmtool",
+  "productName": "ApkmTool",
+  "asar": true,
+  "directories": {
+    "output": "dist/mac-arm64",
+    "buildResources": "assets"
+  },
+  "files": [
+    "package.json",
+    "src/**/*",
+    "assets/icon.png"
+  ],
+  "extraResources": [
+    {
+      "from": "runtime/common",
+      "to": "runtime/common"
+    },
+    {
+      "from": "runtime/mac-arm64",
+      "to": "runtime/bin"
+    }
+  ],
+  "mac": {
+    "target": [
+      {
+        "target": "dir",
+        "arch": ["arm64"]
+      },
+      {
+        "target": "zip",
+        "arch": ["arm64"]
+      }
+    ],
+    "icon": "assets/icon.icns",
+    "category": "public.app-category.developer-tools",
+    "identity": null,
+    "fileAssociations": [
+      { "ext": "apk", "name": "Android APK", "role": "Viewer" },
+      { "ext": "apkm", "name": "Android APKM Bundle", "role": "Viewer" },
+      { "ext": "apkx", "name": "Android APKX Bundle", "role": "Viewer" },
+      { "ext": "xapk", "name": "Android XAPK Bundle", "role": "Viewer" },
+      { "ext": "apks", "name": "Android APKS Set", "role": "Viewer" },
+      { "ext": "aab", "name": "Android App Bundle", "role": "Viewer" }
+    ]
+  }
+}

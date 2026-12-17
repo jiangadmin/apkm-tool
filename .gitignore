@@ -1,0 +1,13 @@
+node_modules/
+dist/
+runtime/
+.DS_Store
+*.log
+*.apk
+*.apkm
+*.apkx
+*.xapk
+*.apks
+*.aab
+*.keystore
+*.jks

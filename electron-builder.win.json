@@ -1,0 +1,46 @@
+{
+  "appId": "com.local.apkmtool",
+  "productName": "ApkmTool",
+  "asar": true,
+  "directories": {
+    "output": "dist/win-x64",
+    "buildResources": "assets"
+  },
+  "files": [
+    "package.json",
+    "src/**/*",
+    "assets/icon.png"
+  ],
+  "extraResources": [
+    {
+      "from": "runtime/common",
+      "to": "runtime/common"
+    },
+    {
+      "from": "runtime/win-x64",
+      "to": "runtime/bin"
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "dir",
+        "arch": ["x64"]
+      },
+      {
+        "target": "zip",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "assets/icon.ico",
+    "signAndEditExecutable": false,
+    "fileAssociations": [
+      { "ext": "apk", "name": "Android APK" },
+      { "ext": "apkm", "name": "Android APKM Bundle" },
+      { "ext": "apkx", "name": "Android APKX Bundle" },
+      { "ext": "xapk", "name": "Android XAPK Bundle" },
+      { "ext": "apks", "name": "Android APKS Set" },
+      { "ext": "aab", "name": "Android App Bundle" }
+    ]
+  }
+}

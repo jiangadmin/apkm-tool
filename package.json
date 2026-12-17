@@ -1,0 +1,21 @@
+{
+  "name": "apkm-tool",
+  "productName": "ApkmTool",
+  "version": "2.0.0",
+  "description": "开箱即用的跨平台 Android 安装包分析与安装工具（支持 APK / APKM / APKX / XAPK / APKS / AAB，macOS & Windows）",
+  "main": "src/main/main.js",
+  "author": "ApkmTool",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test:parsers": "node test/verify-parsers.js",
+    "prepare:runtimes": "node scripts/prepare-runtimes.js",
+    "build:mac": "electron-builder --mac --arm64 --config electron-builder.mac.json",
+    "build:win": "electron-builder --win --x64 --config electron-builder.win.json",
+    "build:all": "npm run build:mac && npm run build:win"
+  },
+  "devDependencies": {
+    "electron": "^35.1.5",
+    "electron-builder": "^26.0.12"
+  }
+}
