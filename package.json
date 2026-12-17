@@ -10,8 +10,8 @@
     "start": "electron .",
     "test:parsers": "node test/verify-parsers.js",
     "prepare:runtimes": "node scripts/prepare-runtimes.js",
-    "build:mac": "electron-builder --mac --arm64 --config electron-builder.mac.json",
-    "build:win": "electron-builder --win --x64 --config electron-builder.win.json",
+    "build:mac": "electron-builder --mac --arm64 --publish never --config electron-builder.mac.json",
+    "build:win": "electron-builder --win --x64 --publish never --config electron-builder.win.json",
     "build:all": "npm run build:mac && npm run build:win"
   },
   "devDependencies": {
